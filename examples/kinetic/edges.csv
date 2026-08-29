@@ -1,0 +1,13 @@
+id,from,to,state,basis,overlapMonths,companySizeFactor,citations
+e-hub-justin,robin-ash,justin-lyle,verified,Current co-founders at Ember Apps,0,1,
+e-hub-dana,robin-ash,dana-oyelaran,verified,Current coworkers at Ember Apps,0,1,
+e-hub-priya,robin-ash,priya-nandakumar,verified,Coworkers at Loopline before Ember Apps,0,1,
+e-hub-marcus,robin-ash,marcus-webb,verified,Current coworkers at Ember Apps,0,1,
+e-justin-sana,justin-lyle,sana-iqbal,inferred,Justin was employee #1 under Sana's predecessor; 3-year overlap,36,0.6,https://example.com/citation/1|https://example.com/citation/2
+e-justin-tobias,justin-lyle,tobias-reyes,inferred,Justin advised Northwind's seed round while Tobias built out the talent function,14,0.4,https://example.com/citation/3
+e-dana-elena,dana-oyelaran,elena-castro,inferred,Dana and Elena overlapped on a joint growth pilot,9,0.5,https://example.com/citation/4
+e-dana-noor,dana-oyelaran,noor-abed,inferred,Former teammates on the same growth pod,20,0.7,https://example.com/citation/5
+e-priya-hassan,priya-nandakumar,hassan-boyd,inferred,Priya mentored Hassan pre-seed,6,0.3,https://example.com/citation/6
+e-priya-wren,priya-nandakumar,wren-oduya,inferred,Priya and Wren were coworkers at Loopline,30,0.6,https://example.com/citation/7
+e-marcus-felix,marcus-webb,felix-tran,inferred,Marcus and Felix shipped a joint infra project together,18,0.5,https://example.com/citation/8
+e-marcus-greta,marcus-webb,greta-solvang,inferred,Marcus interviewed Greta for a staff-eng role that didn't close,4,0.4,https://example.com/citation/9

@@ -1,0 +1,25 @@
+{
+  "name": "embergraph",
+  "version": "0.1.0",
+  "description": "BYOK CLI that turns your own connection data into an interactive warm-path graph.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "eg": "./dist/index.js",
+    "embergraph": "./dist/index.js"
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json && chmod +x dist/index.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@embergraph/core": "workspace:*",
+    "@embergraph/render": "workspace:*",
+    "commander": "^12.1.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2"
+  }
+}

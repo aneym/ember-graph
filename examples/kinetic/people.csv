@@ -1,0 +1,14 @@
+id,name,role,company,linkedin,avatar,isHub
+robin-ash,Robin Ash,Founder,Ember Apps,https://linkedin.com/in/robin-ash-example,,true
+justin-lyle,Justin Lyle,Founder,Ember Apps,https://linkedin.com/in/justin-lyle-example,,false
+dana-oyelaran,Dana Oyelaran,Exec,Ember Apps,https://linkedin.com/in/dana-oyelaran-example,,false
+priya-nandakumar,Priya Nandakumar,Founder,Loopline,https://linkedin.com/in/priya-nandakumar-example,,false
+marcus-webb,Marcus Webb,Exec,Ember Apps,https://linkedin.com/in/marcus-webb-example,,false
+sana-iqbal,Sana Iqbal,Exec,Brightline Goods,https://linkedin.com/in/sana-iqbal-example,,false
+tobias-reyes,Tobias Reyes,Exec,Northwind Robotics,https://linkedin.com/in/tobias-reyes-example,,false
+elena-castro,Elena Castro,Exec,Fenwick Robotics,https://linkedin.com/in/elena-castro-example,,false
+hassan-boyd,Hassan Boyd,Founder,Stackline Labs,https://linkedin.com/in/hassan-boyd-example,,false
+wren-oduya,Wren Oduya,IC,Loopline,https://linkedin.com/in/wren-oduya-example,,false
+felix-tran,Felix Tran,Exec,Stackline Labs,https://linkedin.com/in/felix-tran-example,,false
+greta-solvang,Greta Solvang,Exec,Northwind Robotics,https://linkedin.com/in/greta-solvang-example,,false
+noor-abed,Noor Abed,IC,Brightline Goods,https://linkedin.com/in/noor-abed-example,,false
