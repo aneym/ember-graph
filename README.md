@@ -144,6 +144,12 @@ pnpm run build
 pnpm run test
 ```
 
+## Examples
+
+Every dataset in `examples/` is fully simulated — no real people, companies, or
+profiles. See [examples/PRIVACY.md](./examples/PRIVACY.md). Never commit a real
+network export to this repo.
+
 ## License
 
 MIT — see [LICENSE](./LICENSE).
